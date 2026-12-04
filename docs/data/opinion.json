@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-04 12:48",
+ "updated": "2026-12-04 15:49",
  "sources": {
   "shorts": "JPX 空売り残高（20261201〜20261203公表の3日分）",
-  "wiki": "Wikipedia 閲覧数（直近7日と、その前の4週の1日平均）（途中から取れなかった：wikimedia.org: HTTP 429）",
+  "wiki": "取れなかった（wikimedia.org: HTTP 429）",
   "bsky": "Bluesky（ログインあり・直近4週の投資の話題）"
  },
  "stocks": {
@@ -10,13 +10,6 @@
    "name": "テイカ",
    "shorts": {
     "n": 0
-   },
-   "wiki": {
-    "title": "テイカ",
-    "avg7": 7,
-    "avg28": 6,
-    "ratio": 1.09,
-    "max7": 14
    },
    "bsky": {
     "n7": 0,
@@ -27,7 +20,7 @@
     "r_dn": 0,
     "n28": 2
    },
-   "turnover": 0.77,
+   "turnover": 0.75,
    "rate4": -29.55,
    "notes": {
     "up": [
@@ -47,13 +40,6 @@
     "total": 1.38,
     "last": "11/27"
    },
-   "wiki": {
-    "title": "三井松島ホールディングス",
-    "avg7": 27,
-    "avg28": 37,
-    "ratio": 0.72,
-    "max7": 33
-   },
    "bsky": {
     "n7": 0,
     "wk_prev": 0.0,
@@ -63,7 +49,7 @@
     "r_dn": 0,
     "n28": 0
    },
-   "turnover": 0.76,
+   "turnover": 0.75,
    "rate4": -10.24,
    "notes": {
     "up": [
@@ -78,13 +64,6 @@
    "shorts": {
     "n": 0
    },
-   "wiki": {
-    "title": "日本電設工業",
-    "avg7": 21,
-    "avg28": 24,
-    "ratio": 0.88,
-    "max7": 29
-   },
    "bsky": {
     "n7": 0,
     "wk_prev": 0.0,
@@ -94,7 +73,7 @@
     "r_dn": 0,
     "n28": 0
    },
-   "turnover": 1.1,
+   "turnover": 0.97,
    "rate4": -36.51,
    "notes": {
     "up": [
@@ -109,27 +88,20 @@
    "shorts": {
     "n": 0
    },
-   "wiki": {
-    "title": "セルシス",
-    "avg7": 13,
-    "avg28": 13,
-    "ratio": 1.02,
-    "max7": 17
-   },
    "bsky": {
-    "n7": 5,
-    "wk_prev": 3.3,
-    "pos": 4,
-    "neg": 1,
+    "n7": 6,
+    "wk_prev": 3.0,
+    "pos": 3,
+    "neg": 0,
     "r_up": 0,
     "r_dn": 0,
     "n28": 15
    },
-   "turnover": 0.94,
+   "turnover": 0.78,
    "rate4": -34.04,
    "notes": {
     "up": [
-     "SNSの話題は良い話が多い（良い4・悪い1）",
+     "SNSの話題は良い話が多い（良い3・悪い0）",
      "個人の信用買いが減っている（4週で-34%）"
     ],
     "down": [],
@@ -146,13 +118,6 @@
     "total": 5.19,
     "last": "12/01"
    },
-   "wiki": {
-    "title": "曙ブレーキ工業",
-    "avg7": 40,
-    "avg28": 46,
-    "ratio": 0.87,
-    "max7": 54
-   },
    "bsky": {
     "n7": 0,
     "wk_prev": 0.0,
@@ -162,7 +127,7 @@
     "r_dn": 0,
     "n28": 0
    },
-   "turnover": 0.87,
+   "turnover": 0.83,
    "rate4": -22.81,
    "notes": {
     "up": [
@@ -182,13 +147,6 @@
     "total": 0.99,
     "last": "11/30"
    },
-   "wiki": {
-    "title": "石原産業",
-    "avg7": 38,
-    "avg28": 39,
-    "ratio": 0.97,
-    "max7": 52
-   },
    "bsky": {
     "n7": 0,
     "wk_prev": 0.0,
@@ -198,7 +156,7 @@
     "r_dn": 0,
     "n28": 0
    },
-   "turnover": 0.77,
+   "turnover": 0.79,
    "rate4": -28.97,
    "notes": {
     "up": [
@@ -222,7 +180,7 @@
     "r_dn": 0,
     "n28": 0
    },
-   "turnover": 0.61,
+   "turnover": 0.7,
    "rate4": -27.14,
    "notes": {
     "up": [
@@ -251,7 +209,7 @@
     "r_dn": 0,
     "n28": 1
    },
-   "turnover": 0.7,
+   "turnover": 0.71,
    "rate4": -35.16,
    "notes": {
     "up": [
@@ -275,7 +233,7 @@
     "r_dn": 0,
     "n28": 1
    },
-   "turnover": 1.46,
+   "turnover": 1.26,
    "rate4": -40.63,
    "notes": {
     "up": [
@@ -296,15 +254,15 @@
     "last": "12/01"
    },
    "bsky": {
-    "n7": 1,
+    "n7": 2,
     "wk_prev": 0.3,
     "pos": 0,
     "neg": 0,
     "r_up": 0,
     "r_dn": 0,
-    "n28": 2
+    "n28": 3
    },
-   "turnover": 0.67,
+   "turnover": 0.63,
    "rate4": -86.72,
    "notes": {
     "up": [
@@ -333,7 +291,7 @@
     "r_dn": 0,
     "n28": 3
    },
-   "turnover": 1.38,
+   "turnover": 1.49,
    "rate4": -28.22,
    "notes": {
     "up": [
