@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-07 12:47",
+ "updated": "2026-12-07 15:46",
  "sources": {
   "shorts": "JPX 空売り残高（20261201〜20261204公表の4日分）",
-  "wiki": "取れなかった（wikimedia.org: HTTP 429）",
+  "wiki": "Wikipedia 閲覧数（直近7日と、その前の4週の1日平均）（途中から取れなかった：wikimedia.org: HTTP 429）",
   "bsky": "Bluesky（ログインあり・直近4週の投資の話題）"
  },
  "stocks": {
@@ -10,6 +10,13 @@
    "name": "日本電設工業",
    "shorts": {
     "n": 0
+   },
+   "wiki": {
+    "title": "日本電設工業",
+    "avg7": 22,
+    "avg28": 24,
+    "ratio": 0.93,
+    "max7": 29
    },
    "bsky": {
     "n7": 0,
@@ -20,7 +27,7 @@
     "r_dn": 0,
     "n28": 0
    },
-   "turnover": 1.01,
+   "turnover": 0.91,
    "rate4": -41.21,
    "notes": {
     "up": [
@@ -35,6 +42,13 @@
    "shorts": {
     "n": 0
    },
+   "wiki": {
+    "title": "テイカ",
+    "avg7": 7,
+    "avg28": 6,
+    "ratio": 1.16,
+    "max7": 14
+   },
    "bsky": {
     "n7": 0,
     "wk_prev": 0.7,
@@ -44,7 +58,7 @@
     "r_dn": 0,
     "n28": 2
    },
-   "turnover": 0.76,
+   "turnover": 0.78,
    "rate4": -30.8,
    "notes": {
     "up": [
@@ -59,6 +73,13 @@
    "shorts": {
     "n": 0
    },
+   "wiki": {
+    "title": "鉄建建設",
+    "avg7": 48,
+    "avg28": 56,
+    "ratio": 0.86,
+    "max7": 121
+   },
    "bsky": {
     "n7": 0,
     "wk_prev": 0.3,
@@ -68,7 +89,7 @@
     "r_dn": 0,
     "n28": 1
    },
-   "turnover": 0.7,
+   "turnover": 0.72,
    "rate4": -21.08,
    "notes": {
     "up": [
@@ -88,6 +109,13 @@
     "total": 5.11,
     "last": "12/03"
    },
+   "wiki": {
+    "title": "曙ブレーキ工業",
+    "avg7": 42,
+    "avg28": 46,
+    "ratio": 0.92,
+    "max7": 61
+   },
    "bsky": {
     "n7": 0,
     "wk_prev": 0.0,
@@ -97,7 +125,7 @@
     "r_dn": 0,
     "n28": 0
    },
-   "turnover": 0.87,
+   "turnover": 0.95,
    "rate4": -28.79,
    "notes": {
     "up": [
@@ -118,6 +146,13 @@
     "total": 0.5,
     "last": "12/02"
    },
+   "wiki": {
+    "title": "東京きらぼしフィナンシャルグループ",
+    "avg7": 29,
+    "avg28": 27,
+    "ratio": 1.1,
+    "max7": 44
+   },
    "bsky": {
     "n7": 1,
     "wk_prev": 0.7,
@@ -127,7 +162,7 @@
     "r_dn": 0,
     "n28": 3
    },
-   "turnover": 0.66,
+   "turnover": 0.68,
    "rate4": -87.52,
    "notes": {
     "up": [
@@ -151,7 +186,7 @@
     "r_dn": 0,
     "n28": 0
    },
-   "turnover": 0.72,
+   "turnover": 0.8,
    "rate4": -36.13,
    "notes": {
     "up": [
@@ -171,6 +206,13 @@
     "total": 0.99,
     "last": "11/30"
    },
+   "wiki": {
+    "title": "石原産業",
+    "avg7": 38,
+    "avg28": 38,
+    "ratio": 0.99,
+    "max7": 52
+   },
    "bsky": {
     "n7": 0,
     "wk_prev": 0.0,
@@ -180,7 +222,7 @@
     "r_dn": 0,
     "n28": 0
    },
-   "turnover": 0.81,
+   "turnover": 0.87,
    "rate4": -34.19,
    "notes": {
     "up": [
@@ -200,6 +242,13 @@
     "total": 2.62,
     "last": "12/03"
    },
+   "wiki": {
+    "title": "Jトラスト",
+    "avg7": 71,
+    "avg28": 87,
+    "ratio": 0.82,
+    "max7": 147
+   },
    "bsky": {
     "n7": 0,
     "wk_prev": 0.3,
@@ -209,7 +258,7 @@
     "r_dn": 0,
     "n28": 1
    },
-   "turnover": 0.73,
+   "turnover": 0.8,
    "rate4": -34.69,
    "notes": {
     "up": [
@@ -240,7 +289,7 @@
     "r_dn": 0,
     "n28": 2
    },
-   "turnover": 1.49,
+   "turnover": 1.39,
    "rate4": -36.34,
    "notes": {
     "up": [
@@ -325,13 +374,13 @@
     "n": 0
    },
    "bsky": {
-    "n7": 8,
+    "n7": 9,
     "wk_prev": 0.0,
     "pos": 0,
-    "neg": 0,
+    "neg": 1,
     "r_up": 0,
     "r_dn": 0,
-    "n28": 8
+    "n28": 9
    },
    "rate4": null,
    "notes": {
@@ -346,13 +395,13 @@
     "n": 0
    },
    "bsky": {
-    "n7": 0,
+    "n7": 1,
     "wk_prev": 0.3,
     "pos": 0,
     "neg": 0,
     "r_up": 0,
     "r_dn": 0,
-    "n28": 1
+    "n28": 2
    },
    "rate4": null,
    "notes": {
