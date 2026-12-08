@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-08 12:48",
+ "updated": "2026-12-08 15:47",
  "sources": {
   "shorts": "JPX 空売り残高（20261201〜20261207公表の5日分）",
-  "wiki": "取れなかった（ja.wikipedia.org: HTTP 429・wikimedia.org: HTTP 429）",
+  "wiki": "Wikipedia 閲覧数（直近7日と、その前の4週の1日平均）（途中から取れなかった：ja.wikipedia.org: HTTP 429・wikimedia.org: HTTP 429）",
   "bsky": "Bluesky（ログインあり・直近4週の投資の話題）"
  },
  "stocks": {
@@ -16,6 +16,13 @@
     "total": 1.23,
     "last": "12/01"
    },
+   "wiki": {
+    "title": "SBSホールディングス",
+    "avg7": 63,
+    "avg28": 80,
+    "ratio": 0.79,
+    "max7": 76
+   },
    "bsky": {
     "n7": 0,
     "wk_prev": 0.0,
@@ -25,7 +32,7 @@
     "r_dn": 0,
     "n28": 0
    },
-   "turnover": 0.97,
+   "turnover": 0.94,
    "rate4": -12.02,
    "notes": {
     "up": [
@@ -49,7 +56,7 @@
     "r_dn": 0,
     "n28": 2
    },
-   "turnover": 0.79,
+   "turnover": 0.74,
    "rate4": -32.25,
    "notes": {
     "up": [
@@ -73,7 +80,7 @@
     "r_dn": 0,
     "n28": 3
    },
-   "turnover": 0.93,
+   "turnover": 1.22,
    "rate4": -40.68,
    "notes": {
     "up": [
@@ -97,7 +104,7 @@
     "r_dn": 0,
     "n28": 0
    },
-   "turnover": 0.86,
+   "turnover": 0.91,
    "rate4": -25.64,
    "notes": {
     "up": [
@@ -126,7 +133,7 @@
     "r_dn": 0,
     "n28": 0
    },
-   "turnover": 0.95,
+   "turnover": 0.96,
    "rate4": -22.29,
    "notes": {
     "up": [
@@ -156,7 +163,7 @@
     "r_dn": 0,
     "n28": 0
    },
-   "turnover": 0.85,
+   "turnover": 0.87,
    "rate4": -26.66,
    "notes": {
     "up": [
@@ -185,7 +192,7 @@
     "r_dn": 0,
     "n28": 0
    },
-   "turnover": 0.89,
+   "turnover": 0.83,
    "rate4": -35.47,
    "notes": {
     "up": [
@@ -209,7 +216,7 @@
     "r_dn": 0,
     "n28": 1
    },
-   "turnover": 0.93,
+   "turnover": 0.91,
    "rate4": -8.03,
    "notes": {
     "up": [],
@@ -267,7 +274,7 @@
     "r_dn": 0,
     "n28": 2
    },
-   "turnover": 1.39,
+   "turnover": 0.89,
    "rate4": -39.43,
    "notes": {
     "up": [
@@ -352,20 +359,20 @@
     "n": 0
    },
    "bsky": {
-    "n7": 11,
+    "n7": 12,
     "wk_prev": 0.3,
     "pos": 0,
     "neg": 1,
     "r_up": 0,
     "r_dn": 0,
-    "n28": 12
+    "n28": 13
    },
    "rate4": null,
    "notes": {
     "up": [],
     "down": [],
     "warn": [
-     "SNSで投資の話題が急に増えた（1週間で11件、前の3週は週0.3件）"
+     "SNSで投資の話題が急に増えた（1週間で12件、前の3週は週0.3件）"
     ]
    }
   },
