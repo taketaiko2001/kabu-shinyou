@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-10 12:45",
+ "updated": "2026-12-10 15:45",
  "sources": {
   "shorts": "JPX 空売り残高（20261201〜20261209公表の7日分）",
-  "wiki": "Wikipedia 閲覧数（直近7日と、その前の4週の1日平均）（途中から取れなかった：wikimedia.org: HTTP 429）",
+  "wiki": "取れなかった（wikimedia.org: HTTP 429）",
   "bsky": "Bluesky（ログインあり・直近4週の投資の話題）"
  },
  "stocks": {
@@ -10,13 +10,6 @@
    "name": "テイカ",
    "shorts": {
     "n": 0
-   },
-   "wiki": {
-    "title": "テイカ",
-    "avg7": 5,
-    "avg28": 7,
-    "ratio": 0.75,
-    "max7": 11
    },
    "bsky": {
     "n7": 0,
@@ -27,7 +20,7 @@
     "r_dn": 0,
     "n28": 1
    },
-   "turnover": 0.71,
+   "turnover": 0.73,
    "rate4": -34.82,
    "notes": {
     "up": [
@@ -47,13 +40,6 @@
     "total": 4.98,
     "last": "12/03"
    },
-   "wiki": {
-    "title": "曙ブレーキ工業",
-    "avg7": 45,
-    "avg28": 46,
-    "ratio": 0.97,
-    "max7": 61
-   },
    "bsky": {
     "n7": 0,
     "wk_prev": 0.0,
@@ -63,7 +49,7 @@
     "r_dn": 0,
     "n28": 0
    },
-   "turnover": 0.77,
+   "turnover": 0.64,
    "rate4": -22.22,
    "notes": {
     "up": [
@@ -88,7 +74,7 @@
     "r_dn": 0,
     "n28": 3
    },
-   "turnover": 0.7,
+   "turnover": 0.81,
    "rate4": -19.36,
    "notes": {
     "up": [
@@ -112,7 +98,7 @@
     "r_dn": 0,
     "n28": 0
    },
-   "turnover": 0.8,
+   "turnover": 0.84,
    "rate4": -19.91,
    "notes": {
     "up": [
@@ -128,13 +114,13 @@
     "n": 0
    },
    "bsky": {
-    "n7": 1,
+    "n7": 2,
     "wk_prev": 0.7,
     "pos": 1,
     "neg": 0,
     "r_up": 0,
     "r_dn": 0,
-    "n28": 3
+    "n28": 4
    },
    "rate4": null,
    "notes": {
