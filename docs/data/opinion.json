@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-10 08:27",
+ "updated": "2026-12-10 12:45",
  "sources": {
   "shorts": "JPX 空売り残高（20261201〜20261209公表の7日分）",
-  "wiki": "Wikipedia 閲覧数（直近7日と、その前の4週の1日平均）（途中から取れなかった：wikimedia.org: ProxyError）",
+  "wiki": "Wikipedia 閲覧数（直近7日と、その前の4週の1日平均）（途中から取れなかった：wikimedia.org: HTTP 429）",
   "bsky": "Bluesky（ログインあり・直近4週の投資の話題）"
  },
  "stocks": {
@@ -103,13 +103,6 @@
    "shorts": {
     "n": 0
    },
-   "wiki": {
-    "title": "BuySell Technologies",
-    "avg7": 19,
-    "avg28": 17,
-    "ratio": 1.1,
-    "max7": 29
-   },
    "bsky": {
     "n7": 0,
     "wk_prev": 0.0,
@@ -134,13 +127,6 @@
    "shorts": {
     "n": 0
    },
-   "wiki": {
-    "title": "トヨタ自動車",
-    "avg7": 1581,
-    "avg28": 950,
-    "ratio": 1.66,
-    "max7": 4321
-   },
    "bsky": {
     "n7": 1,
     "wk_prev": 0.7,
@@ -161,13 +147,6 @@
    "name": "KDDI",
    "shorts": {
     "n": 0
-   },
-   "wiki": {
-    "title": "KDDI",
-    "avg7": 568,
-    "avg28": 332,
-    "ratio": 1.71,
-    "max7": 1746
    },
    "bsky": {
     "n7": 4,
@@ -197,13 +176,6 @@
     "total": 0.0,
     "last": "12/03"
    },
-   "wiki": {
-    "title": "ウェザーニューズ",
-    "avg7": 150,
-    "avg28": 136,
-    "ratio": 1.1,
-    "max7": 171
-   },
    "bsky": {
     "n7": 0,
     "wk_prev": 0.0,
@@ -226,13 +198,13 @@
     "n": 0
    },
    "bsky": {
-    "n7": 0,
+    "n7": 2,
     "wk_prev": 0.3,
     "pos": 0,
     "neg": 0,
     "r_up": 0,
     "r_dn": 0,
-    "n28": 1
+    "n28": 3
    },
    "rate4": null,
    "notes": {
