@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11 12:45",
+ "updated": "2026-12-11 15:43",
  "sources": {
   "shorts": "JPX 空売り残高（20261201〜20261210公表の8日分）",
   "wiki": "Wikipedia 閲覧数（直近7日と、その前の4週の1日平均）（途中から取れなかった：wikimedia.org: HTTP 429）",
@@ -18,9 +18,9 @@
    },
    "wiki": {
     "title": "曙ブレーキ工業",
-    "avg7": 47,
-    "avg28": 45,
-    "ratio": 1.03,
+    "avg7": 48,
+    "avg28": 46,
+    "ratio": 1.06,
     "max7": 61
    },
    "bsky": {
@@ -32,7 +32,7 @@
     "r_dn": 0,
     "n28": 0
    },
-   "turnover": 0.64,
+   "turnover": 0.54,
    "rate4": -18.78,
    "notes": {
     "up": [
@@ -64,7 +64,7 @@
     "r_dn": 0,
     "n28": 0
    },
-   "turnover": 0.91,
+   "turnover": 0.86,
    "rate4": -8.72,
    "notes": {
     "up": [],
@@ -82,13 +82,6 @@
     "total": 0.51,
     "last": "11/30"
    },
-   "wiki": {
-    "title": "宮崎銀行",
-    "avg7": 18,
-    "avg28": 17,
-    "ratio": 1.04,
-    "max7": 28
-   },
    "bsky": {
     "n7": 0,
     "wk_prev": 0.0,
@@ -98,7 +91,7 @@
     "r_dn": 0,
     "n28": 0
    },
-   "turnover": 0.79,
+   "turnover": 0.77,
    "rate4": -24.15,
    "notes": {
     "up": [
@@ -113,13 +106,6 @@
    "shorts": {
     "n": 0
    },
-   "wiki": {
-    "title": "BuySell Technologies",
-    "avg7": 16,
-    "avg28": 18,
-    "ratio": 0.91,
-    "max7": 23
-   },
    "bsky": {
     "n7": 0,
     "wk_prev": 0.0,
@@ -129,7 +115,7 @@
     "r_dn": 0,
     "n28": 0
    },
-   "turnover": 0.86,
+   "turnover": 0.76,
    "rate4": -19.85,
    "notes": {
     "up": [
@@ -143,13 +129,6 @@
    "name": "トヨタ",
    "shorts": {
     "n": 0
-   },
-   "wiki": {
-    "title": "トヨタ自動車",
-    "avg7": 1540,
-    "avg28": 948,
-    "ratio": 1.62,
-    "max7": 4321
    },
    "bsky": {
     "n7": 1,
