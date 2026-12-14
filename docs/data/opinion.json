@@ -1,47 +1,11 @@
 {
- "updated": "2026-12-14 12:36",
+ "updated": "2026-12-14 15:44",
  "sources": {
   "shorts": "JPX 空売り残高（20261201〜20261211公表の9日分）",
-  "wiki": "Wikipedia 閲覧数（直近7日と、その前の4週の1日平均）（途中から取れなかった：wikimedia.org: HTTP 429）",
+  "wiki": "取れなかった（wikimedia.org: HTTP 429）",
   "bsky": "Bluesky（ログインあり・直近4週の投資の話題）"
  },
  "stocks": {
-  "1815": {
-   "name": "鉄建建設",
-   "shorts": {
-    "n": 1,
-    "up": 0,
-    "down": 1,
-    "sellers": 0,
-    "total": 0.0,
-    "last": "12/03"
-   },
-   "wiki": {
-    "title": "鉄建建設",
-    "avg7": 47,
-    "avg28": 48,
-    "ratio": 0.97,
-    "max7": 69
-   },
-   "bsky": {
-    "n7": 0,
-    "wk_prev": 0.0,
-    "pos": 0,
-    "neg": 0,
-    "r_up": 0,
-    "r_dn": 0,
-    "n28": 0
-   },
-   "turnover": 0.57,
-   "rate4": -29.94,
-   "notes": {
-    "up": [
-     "個人の信用買いが減っている（4週で-30%）"
-    ],
-    "down": [],
-    "warn": []
-   }
-  },
   "4631": {
    "name": "ＤＩＣ",
    "shorts": {
@@ -52,13 +16,6 @@
     "total": 1.18,
     "last": "12/09"
    },
-   "wiki": {
-    "title": "DIC (企業)",
-    "avg7": 59,
-    "avg28": 70,
-    "ratio": 0.85,
-    "max7": 77
-   },
    "bsky": {
     "n7": 1,
     "wk_prev": 0.7,
@@ -68,7 +25,7 @@
     "r_dn": 0,
     "n28": 3
    },
-   "turnover": 0.84,
+   "turnover": 0.85,
    "rate4": -13.28,
    "notes": {
     "up": [
@@ -85,13 +42,6 @@
    "shorts": {
     "n": 0
    },
-   "wiki": {
-    "title": "ネクステージ (自動車販売)",
-    "avg7": 294,
-    "avg28": 92,
-    "ratio": 3.19,
-    "max7": 1102
-   },
    "bsky": {
     "n7": 1,
     "wk_prev": 0.7,
@@ -101,16 +51,14 @@
     "r_dn": 0,
     "n28": 3
    },
-   "turnover": 0.81,
+   "turnover": 0.74,
    "rate4": -10.11,
    "notes": {
     "up": [
      "個人の信用買いが減っている（4週で-10%）"
     ],
     "down": [],
-    "warn": [
-     "世間の関心が急に高まっている（Wikipediaの閲覧が先月の3.2倍）"
-    ]
+    "warn": []
    }
   },
   "6668": {
@@ -127,7 +75,7 @@
     "r_dn": 0,
     "n28": 3
    },
-   "turnover": 0.74,
+   "turnover": 0.76,
    "rate4": -22.62,
    "notes": {
     "up": [
@@ -147,13 +95,6 @@
     "total": 0.0,
     "last": "12/09"
    },
-   "wiki": {
-    "title": "宮崎銀行",
-    "avg7": 20,
-    "avg28": 17,
-    "ratio": 1.19,
-    "max7": 28
-   },
    "bsky": {
     "n7": 0,
     "wk_prev": 0.0,
@@ -163,7 +104,7 @@
     "r_dn": 0,
     "n28": 0
    },
-   "turnover": 0.8,
+   "turnover": 0.76,
    "rate4": -24.05,
    "notes": {
     "up": [
@@ -178,13 +119,6 @@
    "shorts": {
     "n": 0
    },
-   "wiki": {
-    "title": "BuySell Technologies",
-    "avg7": 15,
-    "avg28": 18,
-    "ratio": 0.86,
-    "max7": 23
-   },
    "bsky": {
     "n7": 0,
     "wk_prev": 0.0,
@@ -194,7 +128,7 @@
     "r_dn": 0,
     "n28": 0
    },
-   "turnover": 0.79,
+   "turnover": 0.75,
    "rate4": -20.1,
    "notes": {
     "up": [
@@ -208,13 +142,6 @@
    "name": "トヨタ",
    "shorts": {
     "n": 0
-   },
-   "wiki": {
-    "title": "トヨタ自動車",
-    "avg7": 906,
-    "avg28": 1086,
-    "ratio": 0.83,
-    "max7": 1018
    },
    "bsky": {
     "n7": 3,
@@ -240,13 +167,6 @@
    "name": "KDDI",
    "shorts": {
     "n": 0
-   },
-   "wiki": {
-    "title": "KDDI",
-    "avg7": 280,
-    "avg28": 391,
-    "ratio": 0.72,
-    "max7": 323
    },
    "bsky": {
     "n7": 3,
