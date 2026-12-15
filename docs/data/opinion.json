@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15 12:34",
+ "updated": "2026-12-15 15:43",
  "sources": {
   "shorts": "JPX 空売り残高（20261201〜20261214公表の10日分）",
   "wiki": "取れなかった（wikimedia.org: HTTP 429）",
@@ -44,7 +44,7 @@
     "r_dn": 0,
     "n28": 3
    },
-   "turnover": 0.78,
+   "turnover": 0.73,
    "rate4": -11.25,
    "notes": {
     "up": [
@@ -68,7 +68,7 @@
     "r_dn": 0,
     "n28": 0
    },
-   "turnover": 0.41,
+   "turnover": 0.48,
    "rate4": -36.56,
    "notes": {
     "up": [
