@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-22 12:37",
+ "updated": "2026-12-22 15:45",
  "sources": {
   "shorts": "JPX 空売り残高（20261201〜20261221公表の15日分）",
-  "wiki": "取れなかった（ja.wikipedia.org: HTTP 429・wikimedia.org: HTTP 429）",
+  "wiki": "Wikipedia 閲覧数（直近7日と、その前の4週の1日平均）（途中から取れなかった：ja.wikipedia.org: HTTP 429・wikimedia.org: HTTP 429）",
   "bsky": "Bluesky（ログインあり・直近4週の投資の話題）"
  },
  "stocks": {
@@ -16,6 +16,13 @@
     "total": 1.17,
     "last": "12/16"
    },
+   "wiki": {
+    "title": "東北電力",
+    "avg7": 64,
+    "avg28": 61,
+    "ratio": 1.06,
+    "max7": 83
+   },
    "bsky": {
     "n7": 0,
     "wk_prev": 0.7,
@@ -25,41 +32,12 @@
     "r_dn": 0,
     "n28": 2
    },
-   "turnover": 0.97,
+   "turnover": 0.91,
    "rate4": -30.54,
    "notes": {
     "up": [
      "機関が空売りを減らしている（報告8件中、減らした6件）",
      "個人の信用買いが減っている（4週で-31%）"
-    ],
-    "down": [],
-    "warn": []
-   }
-  },
-  "3101": {
-   "name": "東洋紡",
-   "shorts": {
-    "n": 1,
-    "up": 0,
-    "down": 1,
-    "sellers": 0,
-    "total": 0.0,
-    "last": "12/08"
-   },
-   "bsky": {
-    "n7": 0,
-    "wk_prev": 0.3,
-    "pos": 0,
-    "neg": 0,
-    "r_up": 0,
-    "r_dn": 0,
-    "n28": 1
-   },
-   "turnover": 1.21,
-   "rate4": -48.94,
-   "notes": {
-    "up": [
-     "個人の信用買いが減っている（4週で-49%）"
     ],
     "down": [],
     "warn": []
@@ -84,7 +62,7 @@
     "r_dn": 0,
     "n28": 1
    },
-   "turnover": 0.89,
+   "turnover": 0.99,
    "rate4": -8.16,
    "notes": {
     "up": [],
@@ -111,11 +89,47 @@
     "r_dn": 0,
     "n28": 0
    },
-   "turnover": 1.38,
+   "turnover": 1.48,
    "rate4": -30.73,
    "notes": {
     "up": [
      "個人の信用買いが減っている（4週で-31%）"
+    ],
+    "down": [],
+    "warn": []
+   }
+  },
+  "3101": {
+   "name": "東洋紡",
+   "shorts": {
+    "n": 1,
+    "up": 0,
+    "down": 1,
+    "sellers": 0,
+    "total": 0.0,
+    "last": "12/08"
+   },
+   "wiki": {
+    "title": "東洋紡",
+    "avg7": 91,
+    "avg28": 94,
+    "ratio": 0.97,
+    "max7": 113
+   },
+   "bsky": {
+    "n7": 0,
+    "wk_prev": 0.3,
+    "pos": 0,
+    "neg": 0,
+    "r_up": 0,
+    "r_dn": 0,
+    "n28": 1
+   },
+   "turnover": 1.16,
+   "rate4": -48.94,
+   "notes": {
+    "up": [
+     "個人の信用買いが減っている（4週で-49%）"
     ],
     "down": [],
     "warn": []
@@ -140,7 +154,7 @@
     "r_dn": 0,
     "n28": 0
    },
-   "turnover": 1.08,
+   "turnover": 1.01,
    "rate4": -13.25,
    "notes": {
     "up": [
@@ -160,16 +174,23 @@
     "total": 1.19,
     "last": "12/14"
    },
+   "wiki": {
+    "title": "堺化学工業",
+    "avg7": 12,
+    "avg28": 10,
+    "ratio": 1.18,
+    "max7": 16
+   },
    "bsky": {
     "n7": 1,
-    "wk_prev": 0.3,
+    "wk_prev": 0.0,
     "pos": 0,
     "neg": 0,
     "r_up": 0,
     "r_dn": 0,
-    "n28": 2
+    "n28": 1
    },
-   "turnover": 0.9,
+   "turnover": 0.89,
    "rate4": -12.47,
    "notes": {
     "up": [
@@ -190,6 +211,13 @@
     "total": 0.8,
     "last": "12/17"
    },
+   "wiki": {
+    "title": "ANYCOLOR",
+    "avg7": 151,
+    "avg28": 111,
+    "ratio": 1.35,
+    "max7": 222
+   },
    "bsky": {
     "n7": 2,
     "wk_prev": 1.0,
@@ -199,7 +227,7 @@
     "r_dn": 0,
     "n28": 5
    },
-   "turnover": 0.71,
+   "turnover": 0.65,
    "rate4": -8.02,
    "notes": {
     "up": [
@@ -216,20 +244,20 @@
     "n": 0
    },
    "bsky": {
-    "n7": 3,
+    "n7": 4,
     "wk_prev": 0.7,
     "pos": 1,
     "neg": 0,
     "r_up": 0,
     "r_dn": 0,
-    "n28": 5
+    "n28": 6
    },
    "rate4": null,
    "notes": {
     "up": [],
     "down": [],
     "warn": [
-     "SNSで投資の話題が急に増えた（1週間で3件、前の3週は週0.7件）"
+     "SNSで投資の話題が急に増えた（1週間で4件、前の3週は週0.7件）"
     ]
    }
   },
